@@ -1,0 +1,20 @@
+{
+  "Product": [
+    {
+      "id": "c14e",
+      "name": "Iphone 17",
+      "price": "1,50,000",
+      "category": "Electronic",
+      "image": "https://m.media-amazon.com/images/I/617O+RkwdPL._SX679_.jpg",
+      "description": "iPhone 17 256 GB: 15.93 cm (6.3″) Display with Promotion, A19 Chip, Center Stage Front Camera for Smarter Group Selfies, Improved Scratch Resistance, All-Day Battery Life; Black"
+    },
+    {
+      "id": "aa2f",
+      "name": "Samsung M05",
+      "price": "6,249",
+      "category": "Electronic",
+      "image": "https://m.media-amazon.com/images/I/81T3olLXpUL._SX679_.jpg",
+      "description": "Samsung Galaxy M05 (Mint Green, 4GB RAM, 64 GB Storage) | 50MP Dual Camera | Bigger 6.7\" HD+ Display | 5000mAh Battery | 25W Fast Charging | 2 Gen OS Upgrade & 4 Year Security Update | Without Charger"
+    }
+  ]
+}
